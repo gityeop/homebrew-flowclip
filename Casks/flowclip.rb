@@ -1,6 +1,6 @@
 cask "flowclip" do
-  version "1.0.25"
-  sha256 "36c42db500d4d3966feda86a7728d5a8f58f50ba5e308579e50e4a605908ab4d"
+  version "1.0.26"
+  sha256 "9b0b76febea1474d4ee9e2015745c04de59df50e9d580732a7b463fefba03390"
 
   url "https://github.com/gityeop/FlowClip/releases/download/v#{version}/FlowClip.zip"
   name "FlowClip"
